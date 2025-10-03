@@ -1,0 +1,8 @@
+Alice Matthews passed the exam.
+Berenice Low failed the exam.
+Adam West failed the exam.
+Robin Harsh passed the exam.
+Maria Perez failed the exam.
+Barry Collins passed the exam.
+Barry Collins achieved an excellent mark!
+Processing stopped: Zoe Connery did not take the exam.
