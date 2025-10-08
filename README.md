@@ -94,3 +94,13 @@ focusing on variables, operators, conditionals, and basic data structures.
   - 3rd: 40–49
   - Fail: below 40
 - Display results in a neatly formatted table
+
+### 13. Stock Price Categorization
+- Categorize stock prices into five ranges: Very low, Low, Medium, High, and Very high
+- Use conditional logic to classify prices
+- Display formatted output with aligned columns
+
+### 14. Employee Salary Categorization
+- Categorize employees by department and salary range
+- Group results by department
+- Print structured table output for clear comparison
