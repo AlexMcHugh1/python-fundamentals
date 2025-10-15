@@ -104,3 +104,15 @@ focusing on variables, operators, conditionals, and basic data structures.
 - Categorize employees by department and salary range
 - Group results by department
 - Print structured table output for clear comparison
+
+### 15. Library Book Sale Summary
+- Read book records (Title, Genre, Price) from a CSV file
+- Calculate total value of books per genre
+- Apply a 10% discount to genres with totals > £20.00
+- Display a formatted table with totals before/after discount and a message
+
+### 16. Fibonacci Investment Projection
+- Compute the nth Fibonacci number (recursive)
+- Measure execution time with a decorator (rounded to 3 decimal places)
+- Validate user input (positive integer)
+- Calculate projected return as Fibonacci(n) × £1000
